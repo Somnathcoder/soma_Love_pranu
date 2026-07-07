@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #ffdde1, #ee9ca7, #1d1025);
+    color: white;
+    overflow-x: hidden;
+}
+
+nav {
+    width: 100%;
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+nav h2 {
+    letter-spacing: 1px;
+}
+
+nav button, .btn, .surprise button, .proposal button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff4b8b, #ff0844);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(255, 0, 90, 0.35);
+    transition: 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.08);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 55px;
+    border-radius: 35px;
+    background: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+}
+
+.tag {
+    color: #ffe0ed;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 21px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.timer div {
+    width: 140px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+.timer span {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.small-text {
+    margin-top: 15px;
+    opacity: 0.8;
+}
+
+.letter-card {
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 35px;
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    text-align: left;
+}
+
+.letter-card h2, .letter-card h3 {
+    text-align: center;
+}
+
+.letter-card p {
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.grid div, .photo {
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(10px);
+    font-size: 18px;
+}
+
+
+
+
+.reasons h2{
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.gallery h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+
+.hero h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+.hero-content h1{
+    font-family: 'Great Vibes', cursive;
+}
+
+
+.surprise h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+.proposal h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+.timer-section h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+.letter-card h2{
+    font-family: 'Great Vibes', cursive;
+}
+
+/* Mobile portrait photos fix */
+.photo {
+    padding: 8px;
+    height: 520px;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        position: relative;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .hero-content {
+        margin-top: 20px;
+        padding: 28px 18px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .timer div {
+        width: 130px;
+    }
+
+    .photos {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        height: 560px;
+    }
+
+    .letter-card p {
+        font-size: 17px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#surpriseMsg, #answer {
+    margin-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.proposal {
+    padding-bottom: 120px;
+}
+
+.hearts span {
+    position: fixed;
+    bottom: -50px;
+    color: #ff2f7d;
+    font-size: 28px;
+    animation: floatHeart 6s linear infinite;
+    z-index: 0;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    h1 {
+        font-size: 38px;
+    }
+
+    nav {
+        padding: 18px;
+    }
+
+    nav h2 {
+        font-size: 16px;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+}
